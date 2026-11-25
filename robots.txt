@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /community.html
+Disallow: /corporate.html
+Disallow: /epk.html
+Disallow: /template.html
+Disallow: /events.html
+Disallow: /.gitignore
+Disallow: /.gitmodules
+Disallow: /Scripts/
+Disallow: /wrangler.jsonc
