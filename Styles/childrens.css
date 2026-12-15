@@ -25,7 +25,7 @@ body.kids-theme {
 
 /* Inherit full-bleed layout, sizing, and parallax from .hero-banner in style.css */
 .hero-banner.kids-hero {
-    background-image: url('./Images/childrens_hero.png'); /* Use '../Images/...' ONLY if moved into Styles/style.css */
+    background-image: url('../Images/childrens_hero.png'); /* Use '../Images/...' ONLY if moved into Styles/style.css */
     border-bottom: 1px solid var(--kids-border-gold);
 }
 
