@@ -24,6 +24,20 @@ body.kids-theme {
 /* Whimsical Storybook Hero */
 .kids-hero {
     position: relative;
+    background: url('../Images/childrens_hero.png') no-repeat center top / cover;
+    background-attachment: scroll; /* Prevents iOS Safari zoom/pixelation bug */
+    min-height: 100svh;
+    padding: 110px 5% 48px 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* .kids-hero {
+    position: relative;
     padding: 140px 5% 80px 5%;
     background:
         radial-gradient(circle at 50% 20%, rgba(91, 44, 131, 0.35) 0%, rgba(20, 22, 39, 0.92) 70%),
@@ -32,7 +46,7 @@ body.kids-theme {
     border-bottom: 1px solid var(--kids-border-gold);
     overflow: hidden;
 }
-
+*/
 .kids-hero-inner {
     max-width: 860px;
     margin: 0 auto;
