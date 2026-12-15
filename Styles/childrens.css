@@ -22,11 +22,36 @@ body.kids-theme {
 }
 
 /* Whimsical Storybook Hero */
-.kids-hero {
+
+/* Inherit full-bleed layout, sizing, and parallax from .hero-banner in style.css */
+.hero-banner.kids-hero {
+    background-image: url('./Images/childrens_hero.png'); /* Use '../Images/...' ONLY if moved into Styles/style.css */
+    border-bottom: 1px solid var(--kids-border-gold);
+}
+
+/* Match index.html's bottom fade, tinted to the Starlit Storybook midnight theme */
+.hero-banner.kids-hero .hero-overlay {
+    background: linear-gradient(
+        to bottom,
+        rgba(20, 22, 39, 0.20) 0%,
+        rgba(30, 24, 48, 0.45) 45%,
+        rgba(20, 22, 39, 0.90) 85%,
+        var(--kids-bg-midnight) 100%
+    );
+}
+
+/* Match index.html's frosted glass card with storybook rounding/tint */
+.hero-banner.kids-hero .hero-text {
+    background: rgba(20, 22, 39, 0.78);
+    border-color: var(--kids-border-gold);
+    border-radius: 18px;
+}
+
+/*.kids-hero {
     position: relative;
     background: url('../Images/childrens_hero.png') no-repeat center top / cover;
     background-attachment: scroll; /* Prevents iOS Safari zoom/pixelation bug */
-    min-height: 100svh;
+/*    min-height: 100svh;
     padding: 110px 5% 48px 5%;
     display: flex;
     flex-direction: column;
@@ -35,6 +60,7 @@ body.kids-theme {
     text-align: center;
     overflow: hidden;
 }
+*/
 
 /* .kids-hero {
     position: relative;
