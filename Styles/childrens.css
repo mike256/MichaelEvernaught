@@ -42,7 +42,7 @@ body.kids-theme {
 
 /* Match index.html's frosted glass card with storybook rounding/tint */
 .hero-banner.kids-hero .hero-text {
-    background: rgba(20, 22, 39, 0.78);
+    background: rgba(20, 22, 39, 0.58);
     border-color: var(--kids-border-gold);
     border-radius: 18px;
 }
