@@ -300,11 +300,11 @@ textarea:focus-visible {
     width: 100%;
     max-width: 900px;
     padding: clamp(1.75rem, 4vw, 3rem) clamp(1.25rem, 4vw, 3.25rem);
-    background: rgba(16, 15, 13, 0.78);
+    background: rgba(16, 15, 13, 0.1);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border: 1px solid rgba(212, 175, 55, 0.32);
-    border-radius: 8px;
+    border-radius: 18px;
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85);
 }
 
