@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Canonical Homepage (Verified Live) -->
+  <url>
+    <loc>https://michaelevernaught.com/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+
+  <!--
+    OPTIONAL EXISTING SUBPAGES:
+    Uncomment ONLY if your "Photo Album" ("Moments of Illumination") or
+    "Children's Shows" ("Storybook Magic") pages are separate HTML routes
+    returning HTTP 200 (do NOT add #anchor links or 301/404 URLs).
+    Replace the slug below with your exact live filename/path:
+
+  <url>
+    <loc>https://michaelevernaught.com/photos</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://michaelevernaught.com/kids</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  -->
+
+  <!--
+    PLANNED 2027 PAGES:
+    Uncomment each block ONLY on the day that live page is published
+    (and update <lastmod> to that day's YYYY-MM-DD date):
+
+  <url>
+    <loc>https://michaelevernaught.com/shows</loc>
+    <lastmod>2027-01-15</lastmod>
+  </url>
+  <url>
+    <loc>https://michaelevernaught.com/epk</loc>
+    <lastmod>2027-01-15</lastmod>
+  </url>
+  <url>
+    <loc>https://michaelevernaught.com/corporate</loc>
+    <lastmod>2027-01-15</lastmod>
+  </url>
+  <url>
+    <loc>https://michaelevernaught.com/shop</loc>
+    <lastmod>2027-02-01</lastmod>
+  </url>
+  -->
+
+</urlset>
